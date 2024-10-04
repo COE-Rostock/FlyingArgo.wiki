@@ -6,7 +6,7 @@ Unlike conventional gliders, the system generates its drive through the passivel
 
 <img src="https://github.com/user-attachments/assets/86998caf-09ea-4e1a-8a3f-51defb651f8d" width="500">
 
-The body remains horizontal during the entire operation, which benefits the use of tilt-sensitive sensor technology
+The body remains horizontal during the entire operation, which benefits the use of tilt-sensitive sensor technology.
 
 **Pressure tolerant system approach:**
 
@@ -26,6 +26,6 @@ The challenges with regard to vehicle guidance are the modular system architectu
 
 **Open innovation**
 
-In order to provide potential users with easy access to the system, the basic model is publicly available. Therefore, on the other pages of this wiki, you can find all informations regarding the [hardware](https://github.com/jonasthyrann/FlyingArgo/wiki/Hardware) and [software](https://github.com/jonasthyrann/FlyingArgo/wiki/Software) architecture, including construction and operating instructions. Furthermore, all project related [publications](https://github.com/jonasthyrann/FlyingArgo/wiki/Publications) as well as the latest [news](https://github.com/jonasthyrann/FlyingArgo/wiki/News) are presented. 
+In order to provide potential users with easy access to the system, the basic model is publicly available. Therefore, on the other pages of this wiki, you can find all informations regarding the [hardware](https://github.com/jonasthyrann/FlyingArgo/wiki/Hardware) and [software](https://github.com/jonasthyrann/FlyingArgo/wiki/Software) architecture, including construction and operating instructions. Furthermore, all project related [publications](https://github.com/jonasthyrann/FlyingArgo/wiki/Publications) as well as the latest [news](https://github.com/jonasthyrann/FlyingArgo/discussions/categories/announcements) are presented. 
 
 If you have any questions, need further information or want to give feedback, please feel free to [contact](https://github.com/jonasthyrann/FlyingArgo/wiki/Contact) us!
