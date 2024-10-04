@@ -1,4 +1,4 @@
-Welcome to the Wiki of the FlyingArgo project. We are focusing on the development of a new kind of underwater glider using the following innovative design approaches.
+Welcome to the Wiki of the FlyingArgo project. We are focusing on the development of a new kind of underwater glider using the following innovative design approaches. The first version is designed for a length of 1.8 meters, a wingspan of 1 meter, a dry weight of 60 kg and a payload capacity of 5 kg.
 
 **"Passive-flapping foil" glide concept:**
 
