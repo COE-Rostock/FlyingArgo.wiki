@@ -21,7 +21,7 @@ Some advantages of the pressure neutral approach are as follows.
 
 **Intelligent, self-adjusting navigation and control system**
 
-The challenges with regard to vehicle guidance are the modular system architecture and the changing operating conditions in different seas. This results in different operational boundary conditions that affect the mass distribution and the resulting center of gravity. Guidance systems used for conventional gliders therefore have to be manually parameterized in a timeconsuming process. Optimal operation is not feasible under these conditions. With the development of an intelligent, selfadjusting navigation and control system, the aforementioned challenges can be addressed. For this purpose, it is necessary to link the information of on-board sensors and selfparameterizing dynamic models.
+The challenges with regard to vehicle guidance are the modular system architecture and the changing operating conditions in different seas. This results in different operational boundary conditions that affect the mass distribution and the resulting center of gravity. Guidance systems used for conventional gliders therefore have to be manually parameterized in a time-consuming process. Optimal operation is not feasible under these conditions. With the development of an intelligent, self-adjusting navigation and control system, the aforementioned challenges can be addressed. For this purpose, it is necessary to link the information of on-board sensors and self-parameterizing dynamic models.
 
 
 **Open innovation**
