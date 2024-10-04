@@ -10,6 +10,6 @@ J. Pabst, J. Thyrann and T. Jeinsch, "A Contribution to the Navigation of an Und
 J. Thyrann, J. Pabst, H. Langosch and S. Kosleck, "Flight Dynamics of an Underwater Glider with Passively Adapting Flapping Wings," OCEANS 2024 - Singapore, Singapore, Singapore, 2024, pp. 1-10, doi: 10.1109/OCEANS51537.2024.10682318.
 
 
-
+**Further Information:**
 For questions or further information regarding our publications, feel free to contact us by mail or on [researchgate](https://www.researchgate.net/profile/Jonas-Thyrann).
 
