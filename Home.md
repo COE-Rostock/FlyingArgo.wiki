@@ -1,10 +1,10 @@
 Welcome to the Wiki of the FlyingArgo project. We are focusing on the development of a new kind of underwater glider using the following innovative design approaches.
 
-**"passive-flapping foil" glide concept:**
+**"Passive-flapping foil" glide concept:**
 
 Unlike conventional gliders, the system generates its drive through the passively induced pitch of the wings instead of tilting the entire body. The body remains horizontal during the entire operation, which benefits the use of tilt-sensitive sensor technology
 
-**pressure tolerant system approach:**
+**Pressure tolerant system approach:**
 
 The system architecture follows a mostly pressure-tolerant approach. The use of large and heavy pressure hulls is avoided to save costs and keep all areas of the system easily accessible. The necessary buoyancy is provided by syntactic buoyancy material. Some advantages of the pressure neutral approach are as follows.
 * quick and easy access to payload and ballast without opening pressure hulls
