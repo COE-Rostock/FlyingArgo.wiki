@@ -1,1 +1,0 @@
-[Funding information](Funding information)
