@@ -1,1 +1,1 @@
-Funded by the German Federal Ministry of Education and Research
+Funded by the German Federal Ministry of Education and Research.
