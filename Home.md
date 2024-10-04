@@ -1,8 +1,12 @@
 Welcome to the Wiki of the FlyingArgo project. We are focusing on the development of a new kind of underwater glider using the following innovative design approaches.
 
+![ArgoAssembly](https://github.com/user-attachments/assets/a12477e2-2d71-4fa3-a904-817667986045)
+
 **"Passive-flapping foil" glide concept:**
 
 Unlike conventional gliders, the system generates its drive through the passively induced pitch of the wings instead of tilting the entire body. The body remains horizontal during the entire operation, which benefits the use of tilt-sensitive sensor technology
+
+![Flugkonzept](https://github.com/user-attachments/assets/86998caf-09ea-4e1a-8a3f-51defb651f8d)
 
 **Pressure tolerant system approach:**
 
