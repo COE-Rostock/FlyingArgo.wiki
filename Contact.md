@@ -2,6 +2,6 @@
 
 Mail: jonas.thyrann@uni-rostock.de
 
-LinkedIn: https://www.researchgate.net/profile/Jonas-Thyrann 
+LinkedIn: www.linkedin.com/in/jonas-thyrann-0b2650236  
 
-ResearchGate: www.linkedin.com/in/jonas-thyrann-0b2650236
+ResearchGate: www.researchgate.net/profile/Jonas-Thyrann 
