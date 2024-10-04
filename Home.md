@@ -2,9 +2,11 @@ Welcome to the Wiki of the FlyingArgo project. We are focusing on the developmen
 
 **"Passive-flapping foil" glide concept:**
 
-Unlike conventional gliders, the system generates its drive through the passively induced pitch of the wings instead of tilting the entire body. The body remains horizontal during the entire operation, which benefits the use of tilt-sensitive sensor technology
+Unlike conventional gliders, the system generates its drive through the passively induced pitch of the wings instead of tilting the entire body.
 
 <img src="https://github.com/user-attachments/assets/86998caf-09ea-4e1a-8a3f-51defb651f8d" width="500">
+
+The body remains horizontal during the entire operation, which benefits the use of tilt-sensitive sensor technology
 
 **Pressure tolerant system approach:**
 
