@@ -1,1 +1,1 @@
-On this page all information about the software of the basic glider model will be published. The first publication is planned for ##.##.####.
+On this page all information about the software of the basic glider model will be published. The first publication is planned until 31.03.2025.
