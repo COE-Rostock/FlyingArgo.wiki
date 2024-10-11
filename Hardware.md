@@ -1,1 +1,1 @@
-On this page all information about the hardware of the basic glider model including CAD files and building instructions will be published. The first publication is planned for 31.03.2025.
+On this page all information about the hardware of the basic glider model including CAD files and building instructions will be published. The first publication is planned until 31.03.2025.
