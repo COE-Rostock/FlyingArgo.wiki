@@ -1,1 +1,1 @@
-On this page all information about the software of the basic glider model will be published. The first publication is planned until 31.03.2025.
+On this page all information about the software of the basic glider model will be published. The first publication is planned after the initial seatrials of the demonstrator in 2025.
